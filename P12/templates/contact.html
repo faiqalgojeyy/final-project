@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}About Me{% endblock %}
+{% block content %}
+
+        <h1>Hubungi saya</h1>
+        <img src="{{ url_for('static', filename='images/751116044156982009.jpg') }}" alt="">
+        <p>Masukan nama dan pesanmu ke dalam form di bawah ini</p>
+        <form action="#" method="post">
+            <label>Nama:</label><br>
+            <input type="text" name="nama"><br>
+            <label>Email:</label><br>
+            <input type="email" name="email"><br>
+            <label>Pesan:</label><br>
+            <textarea name="pesan" rows="4"></textarea><br>
+
+            <button type="submit">Kirim</button>
+        </form>
+        <hr>
+   
+{% endblock %}

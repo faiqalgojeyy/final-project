@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}About Me{% endblock %}
+{% block content %}
+
+        <h1>About Me</h1>
+        <hr>
+
+        <h2>Deskripsi</h2>
+        <p>Hajimemashite, watashi no namae wa Faiq desu</p>
+        <hr>
+
+        <h2>Biodata</h2>
+        <img src="{{ url_for('static', filename='images/_Design Kok Pake Ai_ Meme.jpg') }}" alt="">
+        <p><strong>Nama</strong> Faiq A</p>
+        <p><strong>Kelas</strong> 11 TMR</p>
+        <p><strong>Alamat</strong> Bekasi</p>
+        <hr>
+
+        <h2>Tentang Saya</h2>
+        <p>Halo! saya adalah seorang siswa di Sekolah Murid Merdeka yang senang belajar tentang pemprograman, sekarang saya belajar HTML, dan sedang belajar membuat website pertama saya.</p>
+        
+{% endblock %}

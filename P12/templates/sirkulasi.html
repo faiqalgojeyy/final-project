@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Sirkulasi{% endblock %}
+{% block content %}
+
+<h2>Sirkulasi Peminjaman Buku</h2>
+
+{% if error %}
+<p style="color: red;">{{ error }}</p>
+{% endif %}
+
+<form method="POST">
+    <label>Nama Peminjam</label>
+    <input
+        type="text"
+        name="nama"
+        placeholder="Ketik nama"
+        required
+    >
+    <br><br>
+    <label>Judul Buku</label>
+    <input
+        type="text"
+        name="judul"
+        placeholder="Ketik judul buku"
+        required
+    >
+    <br><br>
+    <button type="submit">Tambah Peminjaman</button>  
+</form>
+<hr>
+
+<h2>Daftar Peminjaman</h2>
+<table border="1" cellpadding="10">
+    <tr>
+        <th>No</th>
+        <th>Nama Peminjam</th>
+        <th>Judul Buku</th>
+        <th>Pengembalian</th>
+    </tr>
+    {% for s in sirkulasi_list %}
+    <tr>
+        <td>{{ loop.index }}</td>
+        <td>{{ s.nama }}</td>
+        <td>{{ s.judul }}</td>
+        <td>
+            <a href="{{ url_for('sirkulasi_kembali', index=loop.index0) }}">
+                Kembalikan
+            </a>
+        </td>
+    </tr>
+    {% else %}
+    <tr>
+        <td colspan="4">Belum ada data.</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}About Me{% endblock %}
+{% block content %}
+
+        <header class="project-header">
+            <h1>My Projects</h1>
+            <p>Berikut adalah beberapa project yang telah saya kerjakan:</p>
+        </header>
+        
+        <main class="project-gallery">
+            <div class="project-card">
+                <img src="{{ url_for('static', filename='images/🤫.jpg') }}" alt="">
+                <div class="project-content">
+                    <h2>Academic Student Tracker</h2>
+                    <p>Aplikasi sederhana pencatat data nilai siswa, penghitung kelulusan dan rata-rata nilai siswa</p>
+                    <button><a href="{{ url_for('student_tracker')}}">View Project</a></button>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="{{ url_for('static', filename='images/🤫.jpg') }}" alt="">
+                <div class="project-content">
+                    <h2>Finance Tracker</h2>
+                    <p>Aplikasi untuk mencatat keuangan, saldo, pendapatan dan pengeluaran</p>
+                    <button><a href="{{ url_for('finance')}}">View Project</a></button>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <img src="{{ url_for('static', filename='images/🤫.jpg') }}" alt="">
+                <div class="project-content">
+                    <h2>Sirkulasi</h2>
+                    <p>Alat untuk mengelola sirkulasi peminjaman buku di perpustakaan</p>
+                   <button><a href="{{ url_for('sirkulasi')}}">View Project</a></button>
+                </div>
+            </div>
+        </main>
+
+{% endblock %}
